@@ -1,0 +1,7 @@
+front/node_modules/
+front/dist/
+back/.gradle/
+back/build/
+*.iml
+.idea/
+.vscode/
